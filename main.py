@@ -1,10 +1,10 @@
 import os
 
-# Santa at the door, sly and frazzled: locked out of his own sleigh,
-# password delivered to nine recipients who cannot type it.
+# Santa at the door, warm and frazzled: one kid turned cookies
+# into a full pitch meeting, and Santa stayed for questions.
 LINE = (
-    "Sorry I'm late — Mrs. Claus changed the sleigh password and "
-    "sent it to the reindeer. All nine. None of them have thumbs."
+    "Sorry I'm late — one kid left milk, cookies, and a 47-slide "
+    "presentation on why he deserves a pony. I stayed for the Q&A."
 )
 assert 1 <= len(LINE) <= 140
 
