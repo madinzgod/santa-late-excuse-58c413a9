@@ -1,9 +1,9 @@
 import os
 
-# Santa at the door, frazzled: he waited for sleep, the binge won.
+# Santa at the door, frazzled: wrong house, warm thanks, cocoa trap.
 LINE = (
-    "Sorry I'm late, love — I waited for you to fall asleep, "
-    "but your 'one more episode' was a season finale."
+    "Sorry I'm late — I delivered to the wrong house first, and they "
+    "thanked me so warmly I stayed for cocoa and a full life update."
 )
 assert 1 <= len(LINE) <= 140
 
