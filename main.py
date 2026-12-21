@@ -1,9 +1,9 @@
 import os
 
-# Santa at the door, frazzled: wrong house, warm thanks, cocoa trap.
+# Santa at the door, sly: nice list, but with a footnote.
 LINE = (
-    "Sorry I'm late — I delivered to the wrong house first, and they "
-    "thanked me so warmly I stayed for cocoa and a full life update."
+    "Sorry I'm late, love — you were on the nice list, but with a "
+    "footnote, and the elves held a full committee hearing about it."
 )
 assert 1 <= len(LINE) <= 140
 
