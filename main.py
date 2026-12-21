@@ -1,9 +1,9 @@
 import os
 
-# Santa at the door, sly: nice list, but with a footnote.
+# Santa at the door, frazzled: betrayed by the doorbell camera.
 LINE = (
-    "Sorry I'm late, love — you were on the nice list, but with a "
-    "footnote, and the elves held a full committee hearing about it."
+    "Sorry I'm late — your doorbell camera kept announcing 'motion "
+    "detected', so I had to sneak past my own sleigh three times."
 )
 assert 1 <= len(LINE) <= 140
 
