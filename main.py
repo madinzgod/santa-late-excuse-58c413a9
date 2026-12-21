@@ -1,9 +1,9 @@
 import os
 
-# Santa at the door, warm: he stopped to protect the brand.
+# Santa at the door, frazzled: caught and interrogated.
 LINE = (
-    "Sorry I'm late — a mall Santa was using my face without asking, "
-    "so I stopped to protect the brand. He cried. I gave him a hug."
+    "Sorry I'm late — I was detained by a toddler with a flashlight "
+    "and excellent questions. No comment on the beard."
 )
 assert 1 <= len(LINE) <= 140
 
