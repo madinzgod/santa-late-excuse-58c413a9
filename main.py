@@ -1,9 +1,9 @@
 import os
 
-# Santa at the door, frazzled: the smart chimney demanded a captcha.
+# Santa at the door, warm: he stopped to protect the brand.
 LINE = (
-    "Sorry I'm late, love — your smart chimney made me prove I'm not "
-    "a robot by picking every picture with a sleigh. There were forty."
+    "Sorry I'm late — a mall Santa was using my face without asking, "
+    "so I stopped to protect the brand. He cried. I gave him a hug."
 )
 assert 1 <= len(LINE) <= 140
 
