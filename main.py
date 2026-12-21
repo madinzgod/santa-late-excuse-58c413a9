@@ -1,9 +1,9 @@
 import os
 
-# Santa at the door, frazzled: betrayed by the doorbell camera.
+# Santa at the door, frazzled: the smart chimney demanded a captcha.
 LINE = (
-    "Sorry I'm late — your doorbell camera kept announcing 'motion "
-    "detected', so I had to sneak past my own sleigh three times."
+    "Sorry I'm late, love — your smart chimney made me prove I'm not "
+    "a robot by picking every picture with a sleigh. There were forty."
 )
 assert 1 <= len(LINE) <= 140
 
